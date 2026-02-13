@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Week ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  overflow:hidden;
+  color:white;
+  text-align:center;
+}
+
+.page{
+  position:absolute;
+  width:100%;
+  height:100vh;
+  top:0;
+  left:100%;
+  padding-top:90px;
+  background-size:cover;
+  background-position:center;
+  transition:0.7s ease;
+}
+
+.page.active{ left:0; }
+.page.slide-left{ left:-100%; }
+
+.page::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+
+.page h1, .page p, .buttons{
+  position:relative;
+  z-index:1;
+}
+
+h1{
+  font-size:48px;
+  margin-bottom:20px;
+  text-shadow:0 0 18px #ff4d88;
+}
+
+p{
+  font-size:38px;
+  width:80%;
+  margin:auto;
+}
+
+/* Buttons */
+.buttons{
+  margin-top:40px;
+}
+
+button{
+  margin:10px;
+  padding:14px 28px;
+  font-size:16px;
+  border:none;
+  border-radius:40px;
+  background:linear-gradient(45deg,#ff416c,#ff4b2b);
+  color:white;
+  cursor:pointer;
+  box-shadow:0 0 20px rgba(255,75,120,0.9);
+  transition:0.4s;
+}
+
+button:hover{
+  transform:scale(1.12);
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  bottom:-40px;
+  font-size:22px;
+  animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+  to{transform:translateY(-120vh); opacity:0;}
+}
+
+@media(max-width:600px){
+  h1{font-size:48px;}
+  p{font-size:16px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌹 Rose Day -->
+<div class="page active" id="page1" style="background-image:url('https://image2url.com/r2/default/images/1770989508874-9c47fe47-0092-4854-ab28-378c102a2df1.png');">
+<h1>🌹 Rose Day</h1>
+
+<p>You are My Sweetheart Bbu🌹❤️</p>
+
+
+<p>You are the rose that makes my life bloom 🌹❤️</p>
+
+<p>🌹Har gulaab mein chhupa hai tera hi naam<p>
+<p>Har khushboo mein mehka hai tera armaan<p>
+
+<p>Is Rose Day par deta hoon yeh pyara sa phool<p>
+<p>Meri jaan, tu hi hai meri duniya ka sabse haseen usool<p>
+🌹💕 🌹❤️</p>
+<div class="buttons">
+  <button onclick="goTo(2)">💍 Propose Day</button>
+</div>
+</div>
+
+<!-- 💍 Propose Day -->
+<div class="page" id="page2" style="background-image:url('https://image2url.com/r2/default/images/1770992771210-5a7f9004-1296-4253-9645-2851b137eeb3.png');">
+<h1>💍 Propose Day</h1>
+<p>Will you be mine today, tomorrow & forever? 💍</p>
+<p>Ek baat hai dil mein, jo aaj kehni hai,
+Teri muskaan hi meri sabse badi rehni hai.
+Haath thaam loon tera zindagi bhar ke liye,
+Kya tum meri humsafar banogi… hamesha ke liye? 💍🌹💍</p>
+<div class="buttons">
+  <button onclick="goTo(1)">🌹 Rose Day</button>
+  <button onclick="goTo(3)">🍫 Chocolate Day</button>
+</div>
+</div>
+
+<!-- 🍫 Chocolate Day -->
+<div class="page" id="page3" style="background-image:url('https://image2url.com/r2/default/images/1770992948020-572a23f3-3d8b-4f81-b567-670b57f80db5.jpg');">
+<h1>🍫 Chocolate Day</h1>
+<p>Your love is sweeter than every chocolate 🍫😍</p>
+<p>Meetha sa din hai, meethi si baat,
+Chocolate ki tarah ho tum meri har raat.
+Is Chocolate Day par bas itna kehna hai,
+Meri jaan, tum bin zindagi lagti hai adhoori si baat.🍫😍</p>
+<div class="buttons">
+  <button onclick="goTo(2)">💍 Propose Day</button>
+  <button onclick="goTo(4)">🧸 Teddy Day</button>
+</div>
+</div>
+
+<!-- 🧸 Teddy Day -->
+<div class="page" id="page4" style="background-image:url('https://image2url.com/r2/default/images/1770994959794-c94fddef-e87e-4394-80b4-0c9d73212208.png');">
+<h1>🧸 Teddy Day</h1>
+<p>This teddy carries my hugs for you 🧸🤗</p>
+<p>Teddy sa soft ho tera dil,<P>
+<P>Aur cute si ho teri har smile.<P>
+<P>Is Teddy Day par deta hoon yeh pyara sa gift,<P>
+Meri jaan, tu hi hai meri life ka sweetest shift.<p>
+<div class="buttons">
+  <button onclick="goTo(3)">🍫 Chocolate Day</button>
+  <button onclick="goTo(5)">🤝 Promise Day</button>
+</div>
+</div>
+
+<!-- 🤝 Promise Day -->
+<div class="page" id="page5" style="background-image:url('https://image2url.com/r2/default/images/1770995964404-d8277f13-28b5-4916-afe6-067994a63522.png
+
+');">
+<h1>🤝 Promise Day</h1>
+<p>I promise to love you more every single day 🤝❤️</p>
+<p>Aaj ka din hai vaadon ka<p>
+<p>Dil se dil ko jodne ka<p>
+<p>Promise karta hoon har khushi mein saath rahunga<p>
+<p>Har gham mein tera haath pakad kar chalunga.<p>
+<div class="buttons">
+  <button onclick="goTo(4)">🧸 Teddy Day</button>
+  <button onclick="goTo(6)">🤗 Hug Day</button>
+</div>
+</div>
+
+<!-- 🤗 Hug Day -->
+<div class="page" id="page6" style="background-image:url('https://image2url.com/r2/default/images/1771001415382-f3bfbebb-0aa6-4fe3-a106-f75df5481769.png');">
+<h1>🤗 Hug Day</h1>
+<p>Your hug is my safe place 🤗💙</p>
+<p>🌹🤗
+<p>Ek pyaara sa hug de do na<p>
+<p>Saari dooriyan mita do na<p>
+<p>Is Hug Day par meri jaan<p>
+<p>Apne dil ke kareeb bula lo na. 💖<p>
+<div class="buttons">
+  <button onclick="goTo(5)">🤝 Promise Day</button>
+  <button onclick="goTo(7)">❤️ Valentine’s Day</button>
+</div>
+</div>
+
+<!-- ❤️ Valentine Day -->
+<div class="page" id="page7" style="background-image:url('https://image2url.com/r2/default/images/1770995964404-d8277f13-28b5-4916-afe6-067994a63522.png');">
+<h1>❤️ Valentine’s Day</h1>
+<p>You are my today, tomorrow and always ❤️💘</p>
+<p>💖✨
+<p>Dil ki kitab mein sirf tera hi naam hai<p>
+<p>Har dhadkan par tera hi paighaam hai<p>
+<p>Is Valentine Day par wada hai mera<p>
+<p>Meri zindagi ka har lamha tere naam hai<p>
+<div class="buttons">
+  <button onclick="goTo(6)">🤗 Hug Day</button>
+  <button onclick="goTo(1)">🌹 Rose Day</button>
+</div>
+</div>
+
+<script>
+let current=1;
+
+function goTo(n){
+  const pages=document.querySelectorAll('.page');
+  pages[current-1].classList.remove('active');
+  pages[current-1].classList.add('slide-left');
+  current=n;
+  setTimeout(()=>{
+    pages.forEach(p=>p.classList.remove('slide-left'));
+    document.getElementById("page"+current).classList.add('active');
+  },300);
+}
+
+/* Floating hearts */
+setInterval(()=>{
+  const h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),10000);
+},500);
+</script>
+
+</body>
+</html>
